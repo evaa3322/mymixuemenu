@@ -1,0 +1,952 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="UJcgCAhol-DF-2XuIGkm3NUMLsRjHQ3e-0gyiHeJVJE" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Exploring the MIXUE Menu: Drinks, Ice Cream and More</title>
+
+<meta name="description" content="Explore the MIXUE menu in the USA, including ice cream, milk tea, boba, fruit tea, coffee, seasonal drinks, and menu information.">
+
+<meta name="keywords" content="MIXUE Menu, MIXUE Menu USA, MIXUE Prices, MIXUE Ice Cream, MIXUE Drinks">
+
+<meta name="author" content="My Mixue Menu">
+
+<link rel="canonical" href="https://mymixuemenu.com/">
+
+<!-- EMBEDDED MIXUE MASCOT FAVICON -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='white'/%3E%3Cpath d='M50 12 Q60 22 70 17 L65 30 Q82 40 77 63 Q75 82 50 86 Q25 82 23 63 Q18 40 35 30 L30 17 Q40 22 50 12Z' fill='white' stroke='%23e71927' stroke-width='5'/%3E%3Cpath d='M35 30 Q28 15 38 9 M65 30 Q75 13 68 8' fill='none' stroke='%23e71927' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='40' cy='49' r='4' fill='%23e71927'/%3E%3Ccircle cx='60' cy='49' r='4' fill='%23e71927'/%3E%3Cpath d='M42 63 Q50 72 58 63' fill='none' stroke='%23e71927' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --red: #e71927;
+  --dark-red: #c91421;
+  --cream: #fffaf0;
+  --yellow: #ffda44;
+  --dark: #292929;
+  --muted: #666;
+  --white: #fff;
+  --border: #eee5df;
+  --shadow: 0 8px 30px rgba(80,35,25,.07);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* HEADER */
+
+header {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 15px rgba(0,0,0,.05);
+  border-bottom: 1px solid #f1e4e4;
+}
+
+.navbar {
+  max-width: 1500px;
+  margin: auto;
+  padding: 12px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--red);
+  font-size: 29px;
+  font-weight: 800;
+  white-space: nowrap;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #242424;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #292929;
+  font-size: 16px;
+  font-weight: 600;
+  transition: .3s;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  color: var(--red);
+}
+
+.nav-button {
+  background: var(--red);
+  color: white !important;
+  padding: 12px 22px;
+  border-radius: 30px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 620px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(205,18,38,.85),
+      rgba(220,25,42,.72)
+    ),
+    url("https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=2000&q=85");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 85px 25px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  background: rgba(255,255,255,.09);
+  border-radius: 50%;
+  top: -160px;
+  left: -60px;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 370px;
+  height: 370px;
+  background: rgba(255,255,255,.08);
+  border-radius: 50%;
+  bottom: -240px;
+  right: -60px;
+}
+
+.hero-content {
+  max-width: 1100px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: var(--yellow);
+  color: #493500;
+  padding: 9px 24px;
+  border-radius: 35px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 27px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 5vw, 65px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 27px;
+  color: #fff;
+}
+
+.hero p {
+  max-width: 950px;
+  margin: auto;
+  font-size: 20px;
+  line-height: 1.9;
+  color: #fff;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 35px;
+  background: #fff;
+  color: var(--red);
+  padding: 15px 38px;
+  border-radius: 35px;
+  font-size: 17px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.hero-button:hover {
+  background: var(--yellow);
+  color: #333;
+  transform: translateY(-3px);
+}
+
+/* INTRO STRIP */
+
+.intro-strip {
+  background: #fff5f1;
+  padding: 24px 20px;
+  text-align: center;
+  border-bottom: 1px solid #f1e4dc;
+}
+
+.intro-strip p {
+  max-width: 950px;
+  margin: auto;
+  color: #62504a;
+  font-size: 15px;
+}
+
+/* MAIN LAYOUT */
+
+.container {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 25px;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 285px;
+  gap: 35px;
+  align-items: start;
+}
+
+.article {
+  background: #fff;
+  padding: 40px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #777;
+  font-size: 13px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+}
+
+.article p {
+  color: #555;
+  font-size: 15.5px;
+  line-height: 1.95;
+  margin-bottom: 20px;
+}
+
+.article h2 {
+  font-size: 23px;
+  line-height: 1.4;
+  color: #292929;
+  margin: 38px 0 17px;
+  padding-left: 15px;
+  border-left: 5px solid var(--red);
+}
+
+.article a {
+  color: var(--red);
+  font-weight: 700;
+  border-bottom: 1px dashed var(--red);
+}
+
+.article a:hover {
+  color: var(--dark-red);
+  border-bottom-style: solid;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  position: sticky;
+  top: 105px;
+}
+
+.sidebar-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 13px;
+  margin-bottom: 23px;
+  box-shadow: var(--shadow);
+}
+
+.sidebar-card h3 {
+  font-size: 18px;
+  margin-bottom: 17px;
+}
+
+.toc {
+  list-style: none;
+}
+
+.toc li {
+  border-bottom: 1px solid #f1e9e7;
+}
+
+.toc li:last-child {
+  border: none;
+}
+
+.toc a {
+  display: block;
+  padding: 9px 0;
+  color: #555;
+  font-size: 13px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.toc a:hover {
+  color: var(--red);
+  padding-left: 5px;
+}
+
+.sidebar-highlight {
+  padding: 17px;
+  background: #fff1f1;
+  border-radius: 8px;
+  border-left: 4px solid var(--red);
+}
+
+.sidebar-highlight p {
+  font-size: 14px;
+  color: #655;
+  line-height: 1.8;
+}
+
+.sidebar-highlight a {
+  color: var(--red);
+  font-weight: 700;
+}
+
+/* USA MAP */
+
+.location-section {
+  background: #fff4ed;
+  padding: 65px 20px;
+  margin: 35px 0 45px;
+  border-radius: 12px;
+}
+
+.location-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.location-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.location-heading span {
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.location-heading h2 {
+  font-size: 30px;
+  margin: 10px 0;
+  color: #292929;
+  line-height: 1.4;
+  border: none;
+  padding: 0;
+}
+
+.location-heading p {
+  color: #666;
+  font-size: 15px;
+  max-width: 760px;
+  margin: auto;
+}
+
+.map-wrapper {
+  background: white;
+  padding: 12px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+.map-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 420px;
+  border: 0;
+  border-radius: 10px;
+}
+
+.location-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.location-item {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 22px;
+  font-size: 14px;
+  color: #555;
+  box-shadow: var(--shadow);
+}
+
+.location-item strong {
+  color: var(--red);
+}
+
+/* FOOTER */
+
+footer {
+  background: #242424;
+  color: white;
+  padding: 60px 25px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 40px;
+}
+
+.footer-logo {
+  color: #ff4b57;
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.footer-column p {
+  color: #bbb;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.footer-column h3 {
+  font-size: 17px;
+  margin-bottom: 18px;
+  color: white;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column li {
+  margin-bottom: 11px;
+}
+
+.footer-column a {
+  color: #bbb;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.footer-column a:hover {
+  color: #ff626b;
+  padding-left: 4px;
+}
+
+.footer-location {
+  margin-top: 15px;
+  color: #ccc;
+  font-size: 13px;
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: auto;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.footer-bottom a {
+  color: #ff626b;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px) {
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 22px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px) {
+
+  .navbar {
+    padding: 13px 12px;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .nav-links {
+    gap: 10px 16px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 65px 18px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero-button {
+    font-size: 15px;
+    padding: 13px 30px;
+  }
+
+  .container {
+    margin: 35px auto;
+    padding: 0 14px;
+  }
+
+  .article {
+    padding: 23px 18px;
+  }
+
+  .article h2 {
+    font-size: 20px;
+  }
+
+  .article p {
+    font-size: 14.5px;
+  }
+
+  .location-heading h2 {
+    font-size: 25px;
+  }
+
+  .map-wrapper iframe {
+    height: 300px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<nav class="navbar">
+
+<a href="https://mymixuemenu.com/" class="logo">
+My<span>Mixue</span>Menu
+</a>
+
+<ul class="nav-links">
+
+<li><a href="https://mymixuemenu.com/">Home</a></li>
+<li><a href="#variety">Menu Choices</a></li>
+<li><a href="#ice-cream">Ice Cream</a></li>
+<li><a href="#milk-tea">Milk Tea</a></li>
+<li><a href="#prices" class="nav-button">Menu Prices</a></li>
+
+</ul>
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+
+<h1>
+Exploring the MIXUE Menu:
+Drinks, Ice Cream and More
+</h1>
+
+<p>
+Discover different MIXUE drinks, creamy ice cream,
+milk tea, fruit beverages, coffee, and helpful
+menu information.
+</p>
+
+<a href="#variety" class="hero-button">
+Explore Menu
+</a>
+
+</div>
+
+</section>
+
+<!-- INTRO STRIP -->
+
+<section class="intro-strip">
+
+
+
+</section>
+
+<!-- MAIN CONTENT -->
+
+<main class="container">
+
+<article class="article">
+
+
+<p>
+Finding a refreshing drink or a sweet dessert can make an ordinary day more enjoyable. MIXUE has become a recognizable name  <a href="https://mymixuemenu.com/">https://mymixuemenu.com/</a>  among people who enjoy ice cream, milk tea, fruit drinks, and other affordable treats. Its menu includes several categories, giving customers different options depending on their taste and preferences. Whether someone enjoys a creamy dessert or a refreshing cold beverage, exploring the MIXUE menu can help them discover something interesting.
+</p>
+
+<h2 id="variety">A Variety of Choices for Different Tastes</h2>
+
+<p>
+One of the interesting things about MIXUE is the variety of products available. Instead of focusing on just one type of refreshment, the brand offers ice cream, fruit tea, milk tea, coffee, and seasonal beverages. This variety makes it easier for customers to choose something suitable for different occasions.
+</p>
+
+<p>
+Some people prefer a simple dessert after a meal, while others enjoy having a cold drink during a break. Having several categories on one menu provides flexibility and allows customers to explore different flavors without visiting multiple places.
+</p>
+
+<h2 id="ice-cream">Ice Cream and Sweet Desserts</h2>
+
+<p>
+Ice cream is an important part of the MIXUE experience. Soft serve is a popular choice for people who enjoy a smooth and creamy dessert. Customers looking for additional flavor options may also find sundaes and other ice cream combinations on the menu.
+</p>
+
+<p>
+Different toppings and flavor combinations can make a dessert more interesting. Chocolate, strawberry, mango, and cookie-inspired options are examples of flavors that appeal to people with different preferences. The availability of particular products may depend on the location and current menu.
+</p>
+
+<h2 id="milk-tea">Milk Tea and Boba Drinks</h2>
+
+<p>
+Milk tea is another category that attracts customers who enjoy creamy beverages. MIXUE offers different milk tea options, including drinks with pearls, pudding, coconut jelly, and other additions. These ingredients provide different textures and make each drink a little different.
+</p>
+
+<p>
+People who are new to milk tea can begin with a simpler flavor before exploring drinks with extra toppings. Customers who already enjoy bubble tea may prefer experimenting with different combinations. Checking the available sizes and ingredients before ordering can also make the experience easier.
+</p>
+
+<h2 id="fruit-tea">Fruit Tea and Refreshing Beverages</h2>
+
+<p>
+Fruit-based drinks provide another option for customers who prefer lighter and more refreshing flavors. Lemonade and fruit tea are examples of beverages that can be enjoyed during warm weather or as an alternative to creamy drinks.
+</p>
+
+<p>
+Fruit tea combines tea flavors with fruity elements to create a different drinking experience. The available choices may change depending on seasonal promotions and individual store menus. Customers can review the current selection to find a drink that matches their preferences.
+</p>
+
+<h2 id="coffee">Coffee and Seasonal Drinks</h2>
+
+<p>
+MIXUE also includes coffee and tea-based beverages in its menu selection. Options such as lattes and other coffee combinations provide alternatives for customers who enjoy coffee alongside desserts or refreshing drinks.
+</p>
+
+<p>
+Seasonal beverages add further variety throughout the year. These limited-time options may introduce different fruit flavors, ingredients, or creative combinations. Since seasonal products are not always available, checking the latest menu information before visiting can help customers understand what they may find at their local store.
+</p>
+
+<h2 id="prices">Understanding Menu Prices Before Ordering</h2>
+
+<p>
+Knowing the approximate cost of different products can help customers make informed choices. Prices may differ depending on the city, store, serving size, and product availability. Additional toppings or special ingredients can also affect the final amount.
+</p>
+
+<p>
+For this reason, customers should check local pricing rather than assuming every location has identical prices. A useful menu guide can make this process simpler by organizing products into clear categories and presenting available price information in an easy-to-read format.
+</p>
+
+<h2 id="menu-info">Making Menu Information Easier to Find</h2>
+
+<p>
+A well-organized menu guide saves time and makes product comparisons more convenient. Instead of searching through several unrelated sources, customers can explore categories and review available options in one place.
+</p>
+
+<p>
+For people who want to understand the different choices before visiting a store,
+provides information about MIXUE products, menu categories, and prices in the USA. The website also organizes information about ice cream, milk tea, fruit tea, coffee, and seasonal drinks, making it easier to explore the available selection.
+</p>
+
+<!-- USA LOCATION BEFORE CONCLUSION -->
+
+<section class="location-section" id="location">
+
+<div class="location-container">
+
+<div class="location-heading">
+
+<span>UNITED STATES</span>
+
+<h2>MIXUE Menu Information Across the USA</h2>
+
+<p>
+Explore our menu guide for customers interested in MIXUE
+drinks, ice cream, and prices across the United States.
+Customers can check their local stores for current
+product availability.
+</p>
+
+</div>
+
+<div class="map-wrapper">
+
+<iframe
+src="https://maps.google.com/maps?q=United%20States%20of%20America&t=&z=4&ie=UTF8&iwloc=&output=embed"
+title="United States of America Location Map"
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<div class="location-details">
+
+<div class="location-item">
+<strong>Country:</strong> United States
+</div>
+
+<div class="location-item">
+<strong>Region:</strong> New York
+</div>
+
+<div class="location-item">
+<strong>Region:</strong> California
+</div>
+
+<div class="location-item">
+<strong>Guide:</strong> MIXUE Menu USA
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONCLUSION -->
+
+<h2 id="conclusion">Final Thoughts</h2>
+
+<p>
+MIXUE offers a range of refreshments and desserts for people with different tastes. From soft serve ice cream and creamy milk tea to fruit beverages and coffee, its menu provides several options worth exploring. Understanding the available categories and checking local prices can make ordering more convenient. With clear menu information, customers can compare choices, discover different flavors, and make their next visit a more enjoyable experience.
+</p>
+
+</article>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="sidebar-card">
+
+<h3>Table of Contents</h3>
+
+<ul class="toc">
+
+<li><a href="#variety">Variety of Choices</a></li>
+<li><a href="#ice-cream">Ice Cream and Desserts</a></li>
+<li><a href="#milk-tea">Milk Tea and Boba</a></li>
+<li><a href="#fruit-tea">Fruit Tea</a></li>
+<li><a href="#coffee">Coffee and Seasonal Drinks</a></li>
+<li><a href="#prices">Menu Prices</a></li>
+<li><a href="#menu-info">Menu Information</a></li>
+<li><a href="#location">USA Location</a></li>
+<li><a href="#conclusion">Final Thoughts</a></li>
+
+</ul>
+
+</div>
+
+<div class="sidebar-card">
+
+<h3>Explore MIXUE</h3>
+
+<div class="sidebar-highlight">
+
+<p>
+Explore ice cream, milk tea, fruit tea, coffee,
+and menu information at
+<a href="https://mymixuemenu.com/">
+My Mixue Menu
+</a>.
+</p>
+
+</div>
+
+</div>
+
+</aside>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer id="footer">
+
+<div class="footer-container">
+
+<div class="footer-column">
+
+<div class="footer-logo">
+My Mixue Menu
+</div>
+
+<p>
+Explore MIXUE menu information, including ice cream,
+milk tea, fruit tea, coffee, and available prices
+across the United States.
+</p>
+
+<div class="footer-location">
+<strong>Location:</strong> United States
+</div>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<ul>
+<li><a href="https://mymixuemenu.com/">Home</a></li>
+<li><a href="#prices">Price List</a></li>
+<li><a href="#variety">Menu Guide</a></li>
+<li><a href="#location">USA Location</a></li>
+<li><a href="#menu-info">Blog</a></li>
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Menu Categories</h3>
+
+<ul>
+<li><a href="#ice-cream">Ice Cream</a></li>
+<li><a href="#milk-tea">Milk Tea</a></li>
+<li><a href="#fruit-tea">Fruit Tea</a></li>
+<li><a href="#coffee">Coffee</a></li>
+<li><a href="#prices">Menu Prices</a></li>
+</ul>
+
+</div>
+
+<div class="footer-column">
+
+<h3>USA Information</h3>
+
+<ul>
+<li><a href="#location">United States</a></li>
+<li><a href="#location">New York</a></li>
+<li><a href="#location">California</a></li>
+<li><a href="#menu-info">Menu Information</a></li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+© 2026 My Mixue Menu. 
+</p>
+
+
+
+
+</p>
+
+</div>
+
+</footer>
+
+</body>
+</html>
